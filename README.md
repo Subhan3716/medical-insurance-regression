@@ -18,18 +18,13 @@ I first built a simple Linear Regression model, then improved the score by addin
 - Model evaluation using MAE, MSE, RMSE, R2, and Adjusted R2
 - Cross-validation
 
-## Files
+## File
 
 - `insurance_linear_regression_project.ipynb` - final cleaned notebook
-- `insurance.csv` - dataset
-- `requirements.txt` - Python libraries needed to run the notebook
-- `linear_regression-Copy1.ipynb` - original baseline notebook
-- `linear_regression_with_feature_eng.ipynb` - original feature engineering notebook
-- `lasso_regression.ipynb` - original Lasso practice notebook
 
 ## Dataset
 
-The dataset contains these columns:
+The notebook uses an insurance dataset with these columns:
 
 - `age`
 - `sex`
@@ -67,10 +62,10 @@ Changing the model helped a little, but feature engineering made the bigger diff
 
 ## How to Run
 
-Install the required libraries:
+Install the required libraries if they are not already installed:
 
 ```bash
-pip install -r requirements.txt
+pip install pandas numpy matplotlib seaborn scikit-learn jupyter
 ```
 
 Open the notebook:
